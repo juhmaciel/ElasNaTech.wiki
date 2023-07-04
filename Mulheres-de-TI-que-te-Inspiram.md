@@ -1,0 +1,71 @@
+<!-- 
+Online HTML, CSS and JavaScript editor to run code online.
+-->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+  <p style="text-align: center;"><strong><h1>Mulheres de TI que te Inspiram</h1></strong></p>
+
+<p><br />
+Todo m&ecirc;s, trazemos um tema para reflex&atilde;o e inspira&ccedil;&atilde;o sobre a presen&ccedil;a das mulheres no mercado de tecnologia: a s&eacute;rie&nbsp;<a href="https://www.alura.com.br/busca?query=mulheres+em+tech&amp;typeFilters=ARTICLE">Mulheres em Tech</a>.</p>
+
+<p>H&aacute; v&aacute;rias mulheres que ganharam destaque ao longo da hist&oacute;ria da tecnologia, seja na cria&ccedil;&atilde;o de um algoritmo, uma linguagem ou de um game cl&aacute;ssico! Ter refer&ecirc;ncias &eacute; algo muito importante para servir de inspira&ccedil;&atilde;o ao longo da carreira. Por isso, nesta edi&ccedil;&atilde;o da s&eacute;rie, trouxemos alguns nomes fundamentais de mulheres que deixaram sua marca.</p>
+
+<h2>1. Ada Lovelace</h2>
+
+<p><img alt="Imagem de perfil da Ada Lovelace." src="https://www.alura.com.br/artigos/assets/mulheres-historia-tecnologia-programacao/ada-lovelace.jpg" /></p>
+
+<p>A brit&acirc;nica&nbsp;<a href="https://www.alura.com.br/artigos/ada-lovelace-charles-babbage-eniac-breve-historia-computacao">Ada Lovelace</a>&nbsp;foi a primeira programadora da hist&oacute;ria. Ela viveu por apenas 36 anos, at&eacute; 1852, mas foi ela quem previu que os computadores fariam mais do que simples c&aacute;lculos matem&aacute;ticos, criando o&nbsp;<strong>primeiro algoritmo</strong>&nbsp;capaz de ser processado por uma m&aacute;quina.</p>
+
+<p>Apesar de n&atilde;o possuir os recursos necess&aacute;rios na &eacute;poca para testar seus estudos, o seu trabalho foi validado posteriormente &agrave; sua morte, quando os equipamentos necess&aacute;rios tornaram-se dispon&iacute;veis.</p>
+
+<p>Atualmente, a Sociedade Brit&acirc;nica de Computa&ccedil;&atilde;o conta com um pr&ecirc;mio que leva o seu nome e coloca em evid&ecirc;ncia avan&ccedil;os significativos em sistemas de informa&ccedil;&atilde;o.&nbsp;<a href="https://www.alura.com.br/artigos/ada-lovelace-charles-babbage-eniac-breve-historia-computacao">Leia aqui mais detalhes da contribui&ccedil;&atilde;o da m&atilde;e da programa&ccedil;&atilde;o</a>.</p>
+
+<h2>2. Mary Kenneth Keller</h2>
+
+<p><img alt="Imagem de perfil da Mary Kenneth Keller." src="https://www.alura.com.br/artigos/assets/mulheres-historia-tecnologia-programacao/mary-kenneth-keller.jpg" /></p>
+
+<p>Mary Kenneth Keller foi uma freira e tamb&eacute;m a primeira mulher a&nbsp;<strong>conquistar um doutorado</strong>&nbsp;em Ci&ecirc;ncias da Computa&ccedil;&atilde;o.</p>
+
+<p>Em sua biografia, destaca-se a importante participa&ccedil;&atilde;o na cria&ccedil;&atilde;o da linguagem de programa&ccedil;&atilde;o&nbsp;<strong>BASIC</strong>, a autoria de&nbsp;<strong>quatro livros</strong>&nbsp;que s&atilde;o refer&ecirc;ncia em computa&ccedil;&atilde;o e programa&ccedil;&atilde;o, al&eacute;m da&nbsp;<strong>funda&ccedil;&atilde;o de um departamento</strong>&nbsp;de ci&ecirc;ncias da computa&ccedil;&atilde;o na Universidade Clarke, onde atuou como diretora at&eacute; falecer em 1985.</p>
+
+<p>Muito envolvida com a educa&ccedil;&atilde;o, h&aacute; registros de suas ideias vision&aacute;rias sobre como o computador seria essencial para auxiliar as pessoas no aprendizado, al&eacute;m daquelas acerca da&nbsp;<strong>intelig&ecirc;ncia artificial</strong>, em uma &eacute;poca em que s&oacute; se achava o tema na fic&ccedil;&atilde;o cient&iacute;fica.</p>
+
+<h2>3. Grace Hopper</h2>
+
+<p><img alt="Imagem de perfil da Grace Hopper." src="https://www.alura.com.br/artigos/assets/mulheres-historia-tecnologia-programacao/grace-hopper.jpg" /></p>
+
+<p>Sabe quando &ldquo;d&aacute; um&nbsp;<strong>bug</strong>&rdquo; no computador? Uma curiosidade sobre Grace Hopper &eacute; que foi por causa dela que come&ccedil;amos a chamar as falhas de &ldquo;bug&rdquo;. Isso porque Grace, ao tentar encontrar a origem de um problema em seu computador, descobriu um inseto morto dentro da m&aacute;quina.</p>
+
+<p>Mas a maior contribui&ccedil;&atilde;o de Hopper sem d&uacute;vida foi durante sua atua&ccedil;&atilde;o como analista de sistemas da Marinha dos Estados Unidos, nas d&eacute;cadas de 1940 e 1950. Ela ficou conhecida como &ldquo;vov&oacute; do&nbsp;<strong>COBOL</strong>&rdquo; por ter desenvolvido a base para a Common Business Oriented Language, usada at&eacute; a atualidade no processamento de bancos de dados comerciais.</p>
+
+<p>Por sua grande contribui&ccedil;&atilde;o, desde 1994 &eacute; realizado em sua homenagem o congresso Grace Hopper Celebration of Women in Computing, que celebra os feitos das mulheres no mundo da computa&ccedil;&atilde;o anualmente.</p>
+
+<h2>4. Carol Shaw</h2>
+
+<p><img alt="Imagem de perfil da Carol Shaw." src="https://www.alura.com.br/artigos/assets/mulheres-historia-tecnologia-programacao/carol-shaw.jpg" /></p>
+
+<p>A Carol Shaw foi a&nbsp;<strong>primeira mulher</strong>&nbsp;a desbravar o universo dos games, na d&eacute;cada de 70. Quando trabalhava na Atari, ela lan&ccedil;ou comercialmente o primeiro jogo criado por uma mulher, o&nbsp;<strong>3-D Tic-Tac-Toe</strong>, que tinha como base o tradicional&nbsp;<strong>jogo da velha</strong>.</p>
+
+<p>Depois, na Activision, ela programou seu jogo de maior repercuss&atilde;o: o&nbsp;<strong>River Raid</strong>, um cl&aacute;ssico que ficou entre os mais populares de sua &eacute;poca. Diferente dos v&aacute;rios games de tiro existentes at&eacute; aquele momento, em que o jogo acontecia em uma tela fixa, no River Raid o avi&atilde;o se&nbsp;<strong>movia verticalmente</strong>&nbsp;ao longo de um rio e combatia inimigos, como outros avi&otilde;es, navios e helic&oacute;pteros.</p>
+
+<p>A hist&oacute;ria de Shaw &eacute; at&eacute; hoje uma inspira&ccedil;&atilde;o para a participa&ccedil;&atilde;o de mulheres na ind&uacute;stria dos videogames.</p>
+# 
+<h2>5. Hedy Lamarr</h2>
+
+<p><img alt="Imagem de perfil da Hedy Lamarr." src="https://www.alura.com.br/artigos/assets/mulheres-historia-tecnologia-programacao/hedy-lamarr.jpg" /></p>
+
+<p>Se hoje temos smartphones conectados ao Wi-Fi, devemos um agradecimento para Hedy Lamarr, uma atriz e inventora austr&iacute;aca nascida em 1914. Junto com o compositor e inventor George Antheil, ela criou um&nbsp;<strong>aparelho de interfer&ecirc;ncia em r&aacute;dio</strong>&nbsp;para despistar radares nazistas, durante a Segunda Guerra.</p>
+
+<p>Na &eacute;poca, a ideia pareceu complicada demais para ser aplicada pelo Departamento de Guerra dos EUA e acabou ficando na gaveta at&eacute; 1962, quando o aparelho passou a ser usado por tropas militares em Cuba.</p>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
