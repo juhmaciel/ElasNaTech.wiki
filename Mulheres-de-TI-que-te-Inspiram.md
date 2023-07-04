@@ -13,7 +13,6 @@ Online HTML, CSS and JavaScript editor to run code online.
   <p style="text-align: center;"><strong><h1>Mulheres de TI que te Inspiram</h1></strong></p>
 
 <p><br />
-Todo m&ecirc;s, trazemos um tema para reflex&atilde;o e inspira&ccedil;&atilde;o sobre a presen&ccedil;a das mulheres no mercado de tecnologia: a s&eacute;rie&nbsp;<a href="https://www.alura.com.br/busca?query=mulheres+em+tech&amp;typeFilters=ARTICLE">Mulheres em Tech</a>.</p>
 
 <p>H&aacute; v&aacute;rias mulheres que ganharam destaque ao longo da hist&oacute;ria da tecnologia, seja na cria&ccedil;&atilde;o de um algoritmo, uma linguagem ou de um game cl&aacute;ssico! Ter refer&ecirc;ncias &eacute; algo muito importante para servir de inspira&ccedil;&atilde;o ao longo da carreira. Por isso, nesta edi&ccedil;&atilde;o da s&eacute;rie, trouxemos alguns nomes fundamentais de mulheres que deixaram sua marca.</p>
 
