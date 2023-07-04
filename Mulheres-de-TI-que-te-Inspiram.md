@@ -64,8 +64,6 @@ Todo m&ecirc;s, trazemos um tema para reflex&atilde;o e inspira&ccedil;&atilde;o
 <p>Se hoje temos smartphones conectados ao Wi-Fi, devemos um agradecimento para Hedy Lamarr, uma atriz e inventora austr&iacute;aca nascida em 1914. Junto com o compositor e inventor George Antheil, ela criou um&nbsp;<strong>aparelho de interfer&ecirc;ncia em r&aacute;dio</strong>&nbsp;para despistar radares nazistas, durante a Segunda Guerra.</p>
 
 <p>Na &eacute;poca, a ideia pareceu complicada demais para ser aplicada pelo Departamento de Guerra dos EUA e acabou ficando na gaveta at&eacute; 1962, quando o aparelho passou a ser usado por tropas militares em Cuba.</p>
-
-  <script src="script.js"></script>
 </body>
 
 </html>
